@@ -32,6 +32,7 @@ import { indexPack } from './api/indexPack.js'
 import { init } from './api/init.js'
 import { isDescendent } from './api/isDescendent.js'
 import { isIgnored } from './api/isIgnored.js'
+import { listAllObjects } from './api/listAllObjects.js'
 import { listBranches } from './api/listBranches.js'
 import { listFiles } from './api/listFiles.js'
 import { listNotes } from './api/listNotes.js'
@@ -107,6 +108,7 @@ export {
   init,
   isDescendent,
   isIgnored,
+  listAllObjects,
   listBranches,
   listFiles,
   listNotes,
@@ -181,6 +183,7 @@ export default {
   init,
   isDescendent,
   isIgnored,
+  listAllObjects,
   listBranches,
   listFiles,
   listNotes,

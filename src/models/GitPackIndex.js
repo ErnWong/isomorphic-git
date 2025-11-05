@@ -263,6 +263,10 @@ export class GitPackIndex {
     this.pack = null
   }
 
+  async getAllOids() {
+    return this.offset.keys()
+  }
+
   async read({ oid }) {
     if (!this.offsets.get(oid)) {
       if (this.getExternalRefDelta) {
